@@ -67,7 +67,10 @@ meta:
   security: 
     pii: false
   notes: "Снапшот только ссылки/ID без секретов."
-consumption:
-  snapshot_url: "https://<user>.github.io/<repo>/matrix_snapshot.yaml"
-  fallback: "paste"
-  refresh_days: 7
+/patch:
+  path: "/consumption"
+  content:
+    snapshot_url: "https://<user>.github.io/<repo>/matrix_snapshot.yaml"
+    fallback: "paste"
+    refresh_days: 7
+
