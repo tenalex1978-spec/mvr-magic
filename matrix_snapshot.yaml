@@ -1,0 +1,69 @@
+version: 2.0
+generated_at: "2025-09-24"
+base_url: "https://drive.google.com"   # инфо-метка, не секреты
+root: "/"
+structure:
+  - code: "01_Master"
+    title: "Master"
+    path: "/01_Master"
+    files:
+      - name: "master.yaml"
+        id: "drive-file-id-xxx"
+        url: "https://drive.google.com/file/d/drive-file-id-xxx/view"
+        tags: ["source-of-truth"]
+  - code: "02_Taxonomy"
+    title: "Taxonomy"
+    path: "/02_Taxonomy"
+    files: []
+  - code: "03_Agents"
+    title: "Agents"
+    path: "/03_Agents"
+    files: []
+  - code: "04_Bots"
+    title: "Bots"
+    path: "/04_Bots"
+    files: []
+  - code: "05_DataSchemas"
+    title: "Data Schemas"
+    path: "/05_DataSchemas"
+    files: []
+  - code: "06_Triggers"
+    title: "Triggers"
+    path: "/06_Triggers"
+    files: []
+  - code: "07_Connections"
+    title: "Connections"
+    path: "/07_Connections"
+    files: []
+  - code: "08_Roadmap"
+    title: "Roadmap"
+    path: "/08_Roadmap"
+    files: []
+  - code: "09_ChangeLog"
+    title: "ChangeLog"
+    path: "/09_ChangeLog"
+    files: []
+  - code: "10_Methods"
+    title: "Methods"
+    path: "/10_Methods"
+    files: []
+  - code: "11_Library"
+    title: "Library"
+    path: "/11_Library"
+    subfolders:
+      - code: "01_Sources"
+        path: "/11_Library/01_Sources"
+        files: []
+      - code: "02_Summaries"
+        path: "/11_Library/02_Summaries"
+        files: []
+      - code: "03_Excerpts"
+        path: "/11_Library/03_Excerpts"
+        files: []
+      - code: "04_Linked_Rules"
+        path: "/11_Library/04_Linked_Rules"
+        files: []
+meta:
+  security: 
+    pii: false
+  notes: "Снапшот только ссылки/ID без секретов."
